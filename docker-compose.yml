@@ -1,0 +1,14 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    container_name: guardstack-db
+    environment:
+      POSTGRES_USER: guard
+      POSTGRES_PASSWORD: guard_dev_pw
+      POSTGRES_DB: guardstack
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+volumes:
+  pgdata:
