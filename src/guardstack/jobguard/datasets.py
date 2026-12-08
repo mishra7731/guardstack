@@ -20,6 +20,7 @@ OPTIONAL_TEXT_FIELDS = (
     "function",
 )
 
+
 class KaggleJobRow(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
@@ -40,7 +41,7 @@ class KaggleJobRow(BaseModel):
     required_education: str | None = None
     industry: str | None = None
     function: str | None = None
-    fraudulent: bool 
+    fraudulent: bool
 
     @model_validator(mode="before")
     @classmethod
