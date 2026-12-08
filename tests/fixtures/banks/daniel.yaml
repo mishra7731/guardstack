@@ -1,0 +1,102 @@
+items:
+  - id: daniel-bs-01
+    kind: education
+    source: "Riverbend Technical Institute — B.S. in Cybersecurity and Network Administration"
+    text: "Earned a B.S. in Cybersecurity and Network Administration"
+    skills: [cybersecurity, network-administration]
+    metrics: []
+    start: 2016-08-01
+    end: 2020-05-31
+    tags: [security, it]
+
+  - id: daniel-cert-secplus
+    kind: certification
+    source: "CompTIA"
+    text: "Earned CompTIA Security+ certification"
+    skills: [comptia-security-plus]
+    metrics: []
+    start: 2021-01-01
+    end: 2021-01-01
+    tags: [security, it]
+  - id: daniel-cert-cysa
+    kind: certification
+    source: "CompTIA"
+    text: "Earned CompTIA CySA+ certification"
+    skills: [comptia-cysa-plus, threat-detection]
+    metrics: []
+    start: 2023-01-01
+    end: 2023-01-01
+    tags: [security]
+  - id: daniel-harborline-01
+    kind: role
+    source: "Harborline Bank — SOC Analyst II"
+    text: "Triage about 150 SIEM alerts per shift in Splunk, escalating confirmed incidents per the bank's playbooks"
+    skills: [splunk, siem, incident-response]
+    metrics: ["~150 SIEM alerts triaged per shift"]
+    start: 2022-03-01
+    end: null
+    tags: [security]
+  - id: daniel-harborline-02
+    kind: role
+    source: "Harborline Bank — SOC Analyst II"
+    text: "Wrote 12 detection rules for suspicious PowerShell and impossible-travel logins, cutting false positives on those alerts by about 30%"
+    skills: [powershell, detection-rules, detection-tuning, splunk, impossible-travel]
+    metrics: ["12 detection rules written", "~30% fewer false positives"]
+    start: 2022-03-01
+    end: null
+    tags: [security]
+  - id: daniel-harborline-03
+    kind: role
+    source: "Harborline Bank — SOC Analyst II"
+    text: "Led phishing investigations end to end: header analysis, IOC extraction, and mailbox purge"
+    skills: [phishing-investigation, header-analysis, ioc-extraction, incident-response]
+    metrics: []
+    start: 2022-03-01
+    end: null
+    tags: [security]
+  - id: daniel-cedar-01
+    kind: role
+    source: "Cedar Valley School District — IT Support Specialist"
+    text: "Supported 900 staff devices across 7 schools through the ticketing system"
+    skills: [it-support, ticketing-systems]
+    metrics: ["900 staff devices supported", "7 schools covered"]
+    start: 2020-06-01
+    end: 2022-02-28
+    tags: [it]
+  - id: daniel-cedar-02
+    kind: role
+    source: "Cedar Valley School District — IT Support Specialist"
+    text: "Rolled out multi-factor authentication for staff email accounts"
+    skills: [mfa, microsoft-365, identity-management]
+    metrics: []
+    start: 2020-06-01
+    end: 2022-02-28
+    tags: [it, security]
+  - id: daniel-detectionlab-01
+    kind: project
+    source: "Home Detection Lab"
+    text: "Built a 4-VM lab to simulate MITRE ATT&CK techniques and test detections"
+    skills: [wazuh, sysmon, atomic-red-team, mitre-attack]
+    metrics: ["4-VM attack simulation lab"]
+    start: 2023-01-01
+    end: 2023-12-31
+    evidence_url: https://github.com/dokafor-sample/detection-lab
+    tags: [security]
+  - id: daniel-phishing-01
+    kind: project
+    source: "Phishing Email Classifier"
+    text: "Trained a TF-IDF and logistic regression model on a public phishing corpus; documented false-positive trade-offs"
+    skills: [python, scikit-learn, tf-idf, logistic-regression, false-positive-analysis]
+    metrics: []
+    start: 2024-01-01
+    end: 2024-12-31
+    tags: [security, ai, data]
+  - id: daniel-meetup-01
+    kind: leadership
+    source: "Columbus Security Meetup — Volunteer Organizer"
+    text: "Host monthly talks and a beginner capture-the-flag night"
+    skills: [community-leadership, capture-the-flag, security-education]
+    metrics: []
+    start: 2023-01-01
+    end: null
+    tags: [security]

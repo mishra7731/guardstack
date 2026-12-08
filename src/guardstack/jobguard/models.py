@@ -50,7 +50,7 @@ class ExperienceItem(BaseModel):
     model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
 
     id: str
-    kind: Literal["role", "project", "education", "leadership"]
+    kind: Literal["role", "project", "education", "leadership", "certification"]
     source: str = Field(min_length=1)                     
     text: str = Field(min_length=1) 
     skills: list[str] = Field(default_factory=list)
@@ -58,11 +58,18 @@ class ExperienceItem(BaseModel):
     start: date | None = None
     end: date | None = None
     evidence_url: HttpUrl | None = None
-    tags: list[str] = Field(default_factory=list)
+    tags: list[
+        Literal["ai", "swe", "data", "data-eng", "security", "it", "qa"]
+    ] = Field(default_factory=list)
 
-    @field_validator("skills", "tags")
+    @field_validator("skills")
     @classmethod
-    def normalize_lowercase_lists(cls, values: list[str]) -> list[str]:
+    def normalize_skills(cls, values: list[str]) -> list[str]:
+        return [v.strip().lower() for v in values if v.strip()]
+
+    @field_validator("tags", mode="before")
+    @classmethod
+    def normalize_tags(cls, values: list[str]) -> list[str]:
         return [v.strip().lower() for v in values if v.strip()]
     
     @model_validator(mode="after")                      

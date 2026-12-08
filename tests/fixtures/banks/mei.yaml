@@ -1,0 +1,83 @@
+items:
+  - id: mei-degree-01
+    kind: education
+    source: "Summit Ridge University — B.S. in Statistics"
+    text: "Earned a B.S. in Statistics with a minor in Computer Science"
+    skills: [statistics, computer-science]
+    metrics: []
+    start: 2016-08-01
+    end: 2020-05-31
+    tags: [data]
+  - id: mei-greenfield-01
+    kind: role
+    source: "Greenfield Logistics — Data Analyst"
+    text: "Built Power BI dashboards tracking on-time delivery and cost per shipment for 4 regional managers"
+    skills: [power-bi, sql, data-analysis]
+    metrics: ["dashboards for 4 regional managers"]
+    start: 2023-09-01
+    end: null
+    tags: [data]
+  - id: mei-greenfield-02
+    kind: role
+    source: "Greenfield Logistics — Data Analyst"
+    text: "Automated a weekly Excel report with SQL and Python, saving about 5 hours per week"
+    skills: [python, sql, excel, automation]
+    metrics: ["~5 hours/week saved by automation"]
+    start: 2023-09-01
+    end: null
+    tags: [data, data-eng]
+  - id: mei-greenfield-03
+    kind: role
+    source: "Greenfield Logistics — Data Analyst"
+    text: "Defined KPI metrics with operations leads and documented them in a shared data dictionary"
+    skills: [kpi-design, data-governance, stakeholder-management]
+    metrics: []
+    start: 2023-09-01
+    end: null
+    tags: [data]
+  - id: mei-pinecrest-01
+    kind: role
+    source: "Pinecrest Software — QA Analyst"
+    text: "Wrote and executed test plans for a scheduling web app used by 200 clinics"
+    skills: [test-planning, qa, jira]
+    metrics: ["test plans for app used by 200 clinics"]
+    start: 2020-07-01
+    end: 2023-08-31
+    tags: [qa]
+  - id: mei-pinecrest-02
+    kind: role
+    source: "Pinecrest Software — QA Analyst"
+    text: "Automated 140 regression test cases with Selenium and pytest"
+    skills: [selenium, pytest, test-automation]
+    metrics: ["140 regression test cases"]
+    start: 2020-07-01
+    end: 2023-08-31
+    tags: [qa]
+  - id: mei-pinecrest-03
+    kind: role
+    source: "Pinecrest Software — QA Analyst"
+    text: "Ran user acceptance testing with client staff before each quarterly release"
+    skills: [uat, test-planning, stakeholder-management]
+    metrics: []
+    start: 2020-07-01
+    end: 2023-08-31
+    tags: [qa]
+  - id: mei-bike-01
+    kind: project
+    source: "City Bike Demand Analysis"
+    text: "Analyzed 2 years of public bike-share trips to find seasonal demand patterns"
+    skills: [python, pandas, tableau]
+    metrics: ["2 years of bike-share trips analyzed"]
+    start: 2024-01-01
+    end: 2024-12-31
+    evidence_url: https://github.com/mlt-sample/bike-demand
+    tags: [data]
+  - id: mei-codebridge-01
+    kind: leadership
+    source: "Code Bridge Austin — Volunteer Tutor"
+    text: "Tutored adult learners in SQL and spreadsheet basics on weekends"
+    skills: [sql, excel, tutoring]
+    metrics: []
+    start: 2021-01-01
+    end: null
+    tags: [data]

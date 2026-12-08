@@ -1,0 +1,121 @@
+items:
+  - id: priya-bs-01
+    kind: education
+    source: "Harbor Point University — B.S. in Computer Engineering"
+    text: "Earned a B.S. in Computer Engineering"
+    skills: [computer-engineering]
+    metrics: []
+    start: 2017-08-01
+    end: 2021-05-31
+    tags: [swe]
+  - id: priya-thesis-01
+    kind: education
+    source: "Lakeview State University — M.S. in Computer Science"
+    text: "Thesis: Evaluating retrieval quality in domain-specific RAG systems"
+    skills: [rag, retrieval-quality, machine-learning]
+    metrics: []
+    start: 2023-08-01
+    end: 2025-05-31
+    tags: [ai, data]
+  - id: priya-northwind-01
+    kind: role
+    source: "Northwind Analytics — Machine Learning Engineer"
+    text: "Built a document classification service with a fine-tuned DistilBERT model, deployed with FastAPI and Docker"
+    skills: [python, pytorch, hugging-face-transformers, fastapi, docker]
+    metrics: []
+    start: 2025-06-01
+    end: null
+    tags: [ai, data]
+  - id: priya-northwind-02
+    kind: role
+    source: "Northwind Analytics — Machine Learning Engineer"
+    text: "Reduced model inference latency from 420 ms to 140 ms by quantizing the model and batching requests"
+    skills: [python, pytorch, model-quantization, inference-optimization]
+    metrics: ["inference latency 420 ms → 140 ms"]
+    start: 2025-06-01
+    end: null
+    tags: [ai, data]
+  - id: priya-northwind-03
+    kind: role
+    source: "Northwind Analytics — Machine Learning Engineer"
+    text: "Wrote evaluation scripts tracking precision and recall per class on a weekly labeled sample"
+    skills: [python, model-evaluation, precision, recall]
+    metrics: []
+    start: 2025-06-01
+    end: null
+    tags: [ai, data]
+  - id: priya-brightpath-01
+    kind: role
+    source: "Brightpath Health — Data Science Intern"
+    text: "Cleaned and joined 3 years of appointment data (about 1.2M rows) in SQL and pandas for a no-show prediction model"
+    skills: [python, pandas, sql]
+    metrics: ["3 years of appointment data", "~1.2M rows joined"]
+    start: 2024-05-01
+    end: 2024-08-31
+    tags: [data, ai]
+  - id: priya-brightpath-02
+    kind: role
+    source: "Brightpath Health — Data Science Intern"
+    text: "Trained a gradient boosting model that improved no-show recall by 18% over the existing rule-based flag"
+    skills: [python, scikit-learn, gradient-boosting, model-evaluation]
+    metrics: ["18% higher no-show recall vs rule-based flag"]
+    #metrics: ["18%"] #written for checking failures
+    start: 2024-05-01
+    end: 2024-08-31
+    tags: [data, ai]
+  - id: priya-cobalt-01
+    kind: role
+    source: "Cobalt Systems — Software Engineer"
+    text: "Maintained Python REST APIs serving internal reporting dashboards"
+    skills: [python, rest-apis]
+    metrics: []
+    start: 2021-07-01
+    end: 2023-07-31
+    tags: [swe]
+  - id: priya-cobalt-02
+    kind: role
+    source: "Cobalt Systems — Software Engineer"
+    text: "Added GitHub Actions CI with unit tests, raising test coverage from 45% to 78%"
+    skills: [python, github-actions, ci-cd, unit-testing]
+    metrics: ["test coverage 45% → 78%"]
+    start: 2021-07-01
+    end: 2023-07-31
+    tags: [swe, qa]
+  - id: priya-policyqa-01
+    kind: project
+    source: "Policy Q&A Assistant"
+    text: "Built a RAG assistant over 300 public policy PDFs with citation-grounded answers"
+    skills: [python, langchain, pgvector, gemini-api, rag]
+    metrics: ["300 policy PDFs indexed"]
+    start: 2025-01-01
+    end: 2025-12-31
+    evidence_url: https://github.com/priya-raman-sample/policy-qa
+    tags: [ai, data]
+  - id: priya-policyqa-02
+    kind: project
+    source: "Policy Q&A Assistant"
+    text: "Created a 60-question evaluation set to measure answer faithfulness"
+    skills: [python, rag, evaluation]
+    metrics: ["60-question faithfulness eval set"]
+    start: 2025-01-01
+    end: 2025-12-31
+    evidence_url: https://github.com/priya-raman-sample/policy-qa
+    tags: [ai, data, qa]
+  - id: priya-fraud-01
+    kind: project
+    source: "Card Fraud Detector"
+    text: "Handled 0.2% class imbalance with class weights and threshold tuning; reported PR-AUC instead of accuracy"
+    skills: [python, scikit-learn, xgboost, class-imbalance]
+    metrics: ["0.2% fraud class rate handled"]
+    start: 2024-01-01
+    end: 2024-12-31
+    tags: [data, ai]
+  - id: priya-women-computing-01
+    kind: leadership
+    source: "Women in Computing, Lakeview State University — Workshop Coordinator"
+    text: "Organized 6 hands-on Python and Git workshops for about 120 students"
+    skills: [python, git, workshop-leadership]
+    metrics: ["6 workshops run", "~120 students reached"]
+    start: 2023-08-01
+    end: 2025-05-31
+    tags: [swe]
